@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indy 500 — Starting Grid Win Heatmap</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Indy 500 Starting Grid</h1>
+  <p class="subtitle">Historical win frequency by starting position &middot; Hover a cell for details</p>
+
+  <div id="grid-wrapper">
+    <div id="col-labels">
+      <span>Inside</span>
+      <span>Middle</span>
+      <span>Outside</span>
+    </div>
+    <div id="grid"></div>
+  </div>
+
+  <div id="legend">
+    <div id="legend-bar"></div>
+    <div id="legend-labels">
+      <span>0 wins</span>
+      <span id="legend-max"></span>
+    </div>
+  </div>
+
+  <div id="time-filter">
+    <div id="time-filter-header">
+      <span class="year-label" id="year-from-label">1911</span>
+      <span id="race-count"></span>
+      <span class="year-label" id="year-to-label">2026</span>
+    </div>
+    <div id="slider-wrap">
+      <div id="slider-track"></div>
+      <div id="slider-fill"></div>
+      <input type="range" id="year-min" min="1911" max="2026" value="1911" step="1">
+      <input type="range" id="year-max" min="1911" max="2026" value="2026" step="1">
+    </div>
+    <div id="time-filter-footer">
+      <span>1911</span>
+      <span>2026</span>
+    </div>
+  </div>
+
+  <div id="tooltip">
+    <div id="tt-pos"></div>
+    <div id="tt-wins"></div>
+    <div id="tt-rate"></div>
+    <div id="tt-notable"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
